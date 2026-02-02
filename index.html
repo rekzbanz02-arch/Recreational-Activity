@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Messenger: @Rekz Banz</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      background-color: #19124e;
+      color: #fefeff;
+    }
+    h1 { color: #fefeff; }
+    
+    h3 { color: #dedef4; font-size: 16px; font-weight: normal;}
+    
+    button {
+      padding: 15px 30px;
+      font-size: 20px;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    button:hover { background-color: #0056b3; }
+    button:disabled { background-color: #ccc; cursor: default; }
+    .question { margin-bottom: 25px; }
+    .correct { color: #00ff88; font-weight: bold; }
+    .wrong { color: #ff5577; font-weight: bold; }
+    .highlight { margin-top: 10px; }
+    input[type="radio"] { transform: scale(1.5); margin-right: 10px; }
+    #finishBtn { font-size: 2em; padding: .1em 1em; }
+    .nav-buttons { margin-top: 20px; display: flex; gap: 10px; }
+
+    #codeInput {
+      font-size: 15px;
+      padding: 10px 20px;
+      width: 265px;
+      border-radius: 8px;
+      border: 2px solid #888;
+    }
+
+    #codeInput::placeholder { font-size: 15px; }
+
+    /* Smaller font for Enter Access Code */
+    #accessSection h2 {
+      font-size: 1.2em;
+      margin-bottom: 10px;
+    }
+
+    /* Style for filename display above access code */
+    #fileDisplay {
+      font-size: 1.3em;
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #9fe3ff;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="accessSection">
+    <p id="fileDisplay"></p> <!-- NEW filename display -->
+    <h3>Enter Access Code: '12345'</h3>
+    <div style="position:relative; display:inline-block;">
+      <input type="password" id="codeInput" placeholder="Enter code here"
+        style="padding-right:45px;">
+    
+      <span id="toggleEye"
+        style="
+          position:absolute;
+          right:12px;
+          top:50%;
+          transform:translateY(-50%);
+          cursor:pointer;
+          font-size:20px;
+          color:#9fe3ff;
+          user-select:none;
+        "
+      >üëÅÔ∏è</span>
+    </div>
+    
+    <br>
+    <button type="button" id="accessSubmit" style="padding:10px 40px; font-size:20px;">Login</button>
+
+    <span id="contactLink" style="margin-left:16px; font-size:14px; text-decoration:underline; cursor:pointer; color:#9fe3ff;">
+     Contact here! 
+    </span>
+
+
+    <p id="message" aria-live="polite"></p>
+    <br>
+    <p id="tipsArea">Loading tips...</p>
+  </div>
+
+  <div id="mainContent" style="display:none;">
+    <div id="reviewerSection">
+      <h1>Reviewer: Recreational Activity</h1>
+ 
+ 
+ <section>
+  <details>
+    <summary>Definition</summary>
+    <ul>
+      <li>Activities done for pleasure, amusement, and enjoyment</li>
+      <li>Helps individuals relax and enjoy free time</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Types</summary>
+    <ul>
+      <li><strong>Outdoor:</strong> hiking, camping, swimming, cycling, basketball</li>
+      <li><strong>Indoor:</strong> chess, table tennis, badminton, yoga, dancing</li>
+    </ul>
+  </details>  <h2>III. Benefits of Recreational Activities</h2>
+  <ul>
+    <li>Improves physical and mental health</li>
+    <li>Builds confidence and life skills</li>
+    <li>Encourages teamwork and social bonding</li>
+    <li>Reduces stress and promotes relaxation</li>
+  </ul>  <h2>IV. Aquatic Activities / Swimming</h2>
+  <ul>
+    <li>Movement of the body through water using different techniques</li>
+    <li>Purposes: exercise, competition, relaxation, safety</li>
+  </ul>  <h2>V. Understanding Risks in Aquatic Activities</h2>
+  <details>
+    <summary>Importance</summary>
+    <ul>
+      <li>Prevents accidents and injuries</li>
+      <li>Identifies hazards early</li>
+      <li>Ensures proper preparation and safe behavior</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Common Risk Factors</summary>
+    <ul>
+      <li><strong>Human:</strong> lack of skills, fatigue, swimming while drunk</li>
+      <li><strong>Environmental:</strong> poor visibility, bad weather, unsafe water</li>
+      <li><strong>Equipment:</strong> improper or unsafe equipment use</li>
+    </ul>
+  </details>  <h2>VI. Safety Practices in Swimming</h2>
+  <ul>
+    <li>Never swim alone; always have a buddy</li>
+    <li>Know personal limits and avoid overexertion</li>
+    <li>Learn floating and treading water</li>
+    <li>Follow pool rules and lifeguard instructions</li>
+    <li>Learn basic first aid and CPR</li>
+  </ul>  <h2>VII. Basic Pool Rules and Etiquette</h2>
+  <ul>
+    <li>Shower before entering the pool</li>
+    <li>No running near pool areas</li>
+    <li>Respect other swimmers</li>
+    <li>No glass items</li>
+    <li>No diving in shallow areas</li>
+  </ul>  <h2>VIII. Swimming Equipment</h2>
+  <ul>
+    <li><strong>Swimwear:</strong> reduces water resistance</li>
+    <li><strong>Goggles:</strong> protect eyes and improve vision</li>
+    <li><strong>Swim cap:</strong> reduces drag and keeps hair in place</li>
+  </ul>  <h2>IX. Basic Swimming Techniques</h2>
+  <details>
+    <summary>Breathing</summary>
+    <ul>
+      <li>Inhale through mouth when head turns out</li>
+      <li>Exhale underwater through nose or mouth</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Kicking</summary>
+    <ul>
+      <li>Flutter kick for freestyle and backstroke</li>
+      <li>Movement comes from hips</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Floating</summary>
+    <ul>
+      <li>Develops balance and buoyancy</li>
+      <li>Important for survival and rest</li>
+    </ul>
+  </details>
+  <details>
+    <summary>Gliding</summary>
+    <ul>
+      <li>Improves body position and streamlining</li>
+      <li>Enhances efficiency</li>
+    </ul>
+  </details>  <h2>Emergency First Aid Management</h2>
+  <h3>Aims of First Aid</h3>
+  <ul>
+    <li>Preserve life</li>
+    <li>Prevent condition from worsening</li>
+    <li>Promote recovery</li>
+    <li>Protect the unconscious</li>
+  </ul>  <h3>DRABC Priority System</h3>
+  <ul>
+    <li><strong>D ñ Danger:</strong> ensure safety</li>
+    <li><strong>R ñ Response:</strong> check responsiveness</li>
+    <li><strong>A ñ Airway:</strong> head tiltñchin lift</li>
+    <li><strong>B ñ Breathing:</strong> look, listen, feel (10s)</li>
+    <li><strong>C ñ Circulation:</strong> control bleeding</li>
+  </ul>  <h3>Bandages</h3>
+  <ul>
+    <li>Uses: control bleeding, cover wounds, support injuries</li>
+    <li>Types: gauze, triangular, elastic, tubular</li>
+  </ul>  <h3>Common Outdoor Injuries</h3>
+  <ul>
+    <li>Bruise, cut, abrasion, sprain, strain</li>
+  </ul>  <h2>Leave No Trace Principles</h2>
+  <ol>
+    <li>Plan ahead and prepare</li>
+    <li>Travel and camp on durable surfaces</li>
+    <li>Dispose of waste properly</li>
+    <li>Leave what you find</li>
+    <li>Minimize campfire impacts</li>
+    <li>Respect wildlife</li>
+    <li>Be considerate of other visitors</li>
+  </ol>  <h2>Navigation Basics</h2>
+  <ul>
+    <li>Compass is the main navigation tool</li>
+    <li>Types: lensatic, baseplate, baseplate with mirror</li>
+    <li>Azimuth: angle measured clockwise from True North</li>
+    <li>Back azimuth: add or subtract 180∞</li>
+  </ul>  <h2>Map Reading Fundamentals</h2>
+  <ul>
+    <li>Map represents an area on a flat surface</li>
+    <li>Parts: orientation, scale, legend, coordinates</li>
+    <li>Contour lines show terrain elevation</li>
+    <li>Declination: angle between True North and Magnetic North</li>
+    <li>Northings increase south to north; eastings west to east</li>
+  </ul>
+</section>
+ 
+ 
+ 
+ 
+ 
+ 
+      <button onclick="showQuiz()">Start Quiz</button>
+    </div>
+
+    <div id="quizSection" style="display:none;">
+      <h1>Quiz: Recreational Activity</h1>
+      <p style="font-size: 15px; font-weight: 600; margin: 0;">Multiple-Choice Quiz (random items)</p>
+      <form id="quizForm"></form>
+
+      <div class="nav-buttons">
+        <button id="finishBtn">Score</button>
+        <button type="button" onclick="refreshQuiz()">Restart Quiz</button>
+        <button type="button" onclick="backToReviewer()">Reviewer</button>
+      </div>
+      <div id="result" class="highlight"></div>
+    </div>
+  </div>
+
+<!-- CONTACT POPUP MODAL -->
+<div id="contactModalBG" style="
+  display:none; 
+  position:fixed; 
+  top:0; left:0; 
+  width:100%; height:100%; 
+  background:rgba(0,0,0,0.6); 
+  z-index:1000;
+">
+  <div id="contactModal" style="
+    background:#ffffff; 
+    color:#000; 
+    width:90%; 
+    max-width:450px; 
+    margin:80px auto; 
+    padding:25px; 
+    border-radius:12px; 
+    box-shadow:0 0 15px rgba(0,0,0,0.5);
+  ">
+
+    <h2 style="margin-top:0; font-size:22px; text-align:center;">
+      Fill-in with your details here. <br>I'll contact you shortly!
+    </h2>
+
+    <label>Name:</label>
+    <input id="c_name" type="text" style="width:100%; padding:8px; margin-bottom:10px;">
+
+    <label>Contact No.:</label>
+    <input id="c_contact" type="text" style="width:100%; padding:8px; margin-bottom:10px;">
+
+    <label>Social Media Account:</label>
+    <input id="c_social" type="text" style="width:100%; padding:8px; margin-bottom:10px;">
+
+    <label>Request / Comment:</label>
+    <textarea id="c_request" style="width:100%; padding:8px; margin-bottom:10px; height:80px;"></textarea>
+
+    <button id="c_submit" style="
+      width:100%; padding:10px; 
+      background:#007BFF; color:#fff; border:none; border-radius:6px;
+      margin-top:10px; font-size:18px;
+    ">Submit</button>
+
+    <button id="c_close" style="
+      width:100%; padding:10px; 
+      background:#444; color:#fff; border:none; border-radius:6px;
+      margin-top:10px; font-size:18px;
+    ">Close</button>
+<!--
+    <p style="margin-top:20px; font-size:20px; text-align:center; color:#333;">
+      or you can contact this messenger: <b>@Rekz Banz</b>
+    </p>
+-->
+
+  </div>
+</div>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    // ===== SHOW / HIDE PASSWORD TOGGLE =====
+    const toggleEye = document.getElementById("toggleEye");
+  const codeInputEye = document.getElementById("codeInput");
+
+  toggleEye.addEventListener("click", () => {
+    if (codeInputEye.type === "password") {
+      codeInputEye.type = "text";
+      toggleEye.textContent = "üôà"; // hide icon
+    } else {
+      codeInputEye.type = "password";
+      toggleEye.textContent = "üëÅÔ∏è"; // show icon
+    }
+  });
+
+  // ===== Display filename on login page =====
+  const quizTitleEl = document.querySelector("#quizSection h1");
+  const displayFileName = quizTitleEl ? quizTitleEl.textContent.replace("Quiz: ", "").trim() : "index.html";
+  const fileDisplay = document.getElementById("fileDisplay");
+  if (fileDisplay) fileDisplay.textContent = displayFileName;
+
+  // ===== SETTINGS =====
+  const BIN_URL_CODE = "https://api.jsonbin.io/v3/b/68ec7ba7d0ea881f409fea07/latest";
+  const BIN_URL_TIPS = "https://api.jsonbin.io/v3/b/68f1b652ae596e708f180d5d/latest";
+  const MASTER_KEY_CODE = "$2a$10$CvK4w8DTXZ1//5H1cpGQIerIT8Kzvk0FQHosdNm.XS0Q9n6sMmaf6";
+  const MASTER_KEY_TIPS = "$2a$10$CvK4w8DTXZ1//5H1cpGQIerIT8Kzvk0FQHosdNm.XS0Q9n6sMmaf6";
+
+  // === LOGGER BIN (Access Log) ===
+  const BIN_URL_LOG = "https://api.jsonbin.io/v3/b/6911a123d0ea881f40df102a";
+  const MASTER_KEY_LOG = MASTER_KEY_CODE;
+
+  // === SCORE LOG BIN (New) ===
+  const BIN_URL_SCORE = "https://api.jsonbin.io/v3/b/6912985cd0ea881f40e0cf7c";
+  const MASTER_KEY_SCORE = MASTER_KEY_CODE;
+
+  // ===== ELEMENTS =====
+  const accessSection = document.getElementById("accessSection");
+  const mainContent = document.getElementById("mainContent");
+  const codeInput = document.getElementById("codeInput");
+  const accessSubmit = document.getElementById("accessSubmit");
+  const message = document.getElementById("message");
+  const tipsArea = document.getElementById("tipsArea");
+
+// ===============================
+// CONTACT MODAL LOGIC (WORKING)
+// ===============================
+
+// open modal
+const contactLink = document.getElementById("contactLink");
+const contactBG = document.getElementById("contactModalBG");
+const contactClose = document.getElementById("c_close");
+const contactSubmit = document.getElementById("c_submit");
+
+if (contactLink && contactBG) {
+  contactLink.addEventListener("click", () => {
+    contactBG.style.display = "block";
+  });
+}
+
+if (contactClose && contactBG) {
+  contactClose.addEventListener("click", () => {
+    contactBG.style.display = "none";
+  });
+}
+// ===============================
+// CONTACT SUBMISSION SAVE LOGIC
+// ===============================
+const BIN_CONTACT_LOG = "https://api.jsonbin.io/v3/b/69146372d0ea881f40e3989e";
+const MASTER_KEY_CONTACT = MASTER_KEY_CODE;
+
+if (contactSubmit) {
+  contactSubmit.addEventListener("click", async () => {
+    const name = document.getElementById("c_name").value.trim();
+    const contact = document.getElementById("c_contact").value.trim();
+    const social = document.getElementById("c_social").value.trim();
+    const request = document.getElementById("c_request").value.trim();
+
+    if (!name || !contact || !request) {
+      alert("Please fill out name, contact, and request/comment.");
+      return;
+    }
+
+    const quizTitleElLocal = document.querySelector("#quizSection h1");
+    const fileName = quizTitleElLocal
+      ? quizTitleElLocal.textContent.replace("Quiz: ", "").trim()
+      : "index.html";
+
+    const deviceInfo = await getDeviceInfo();
+
+    try {
+      const getRes = await fetch(`${BIN_CONTACT_LOG}/latest`, {
+        headers: { "X-Master-Key": MASTER_KEY_CONTACT }
+      });
+      const data = await getRes.json();
+      const logs = Array.isArray(data.record) ? data.record : [];
+
+      logs.push({
+        event: "Client Request",
+        request,
+        name,
+        contact,
+        social,
+        filename: fileName,
+        timestamp: new Date().toLocaleString(),
+        device: deviceInfo
+      });
+
+      await fetch(BIN_CONTACT_LOG, {
+        method: "PUT",
+        headers: {
+          "Content-Type": "application/json",
+          "X-Master-Key": MASTER_KEY_CONTACT
+        },
+        body: JSON.stringify(logs)
+      });
+
+      alert("Message sent!");
+      contactBG.style.display = "none";
+
+    } catch (err) {
+      alert("Error sending contact message.");
+      console.error(err);
+    }
+  });
+}
+
+
+
+  // ===== HELPERS =====
+  function findStringKey(obj, keyName) {
+    if (!obj || typeof obj !== "object") return undefined;
+    for (const k in obj) {
+      if (k.toLowerCase() === keyName.toLowerCase() && typeof obj[k] === "string") {
+        return obj[k];
+      }
+      const v = obj[k];
+      if (typeof v === "object") {
+        const nested = findStringKey(v, keyName);
+        if (nested) return nested;
+      }
+    }
+  }
+
+  async function getDeviceInfo() {
+    const uaData = navigator.userAgentData || {};
+    const ua = navigator.userAgent;
+    const platform = navigator.platform;
+    const language = navigator.language;
+    const screenResolution = `${window.screen.width}x${window.screen.height}`;
+    const browserVersion = uaData.brands
+      ? uaData.brands.map(b => `${b.brand} ${b.version}`).join(", ")
+      : ua;
+
+    // Determine general device type
+    const uaLower = ua.toLowerCase();
+    let deviceType = "desktop";
+    if (/mobi|iphone|android/i.test(uaLower)) {
+      deviceType = "mobile";
+    } else if (/tablet|ipad|nexus 7|nexus 10/i.test(uaLower)) {
+      deviceType = "tablet";
+    }
+
+    // Get approximate IP + region/country info (non-identifying)
+    let networkInfo = "Unavailable";
+    try {
+      const res = await fetch("https://ipapi.co/json/");
+      if (res.ok) {
+        const info = await res.json();
+        networkInfo = {
+          ip: info.ip,
+          city: info.city,
+          region: info.region,
+          country: info.country_name,
+          org: info.org
+        };
+      }
+    } catch {
+      networkInfo = "Network lookup failed";
+    }
+
+    // Optional: request geolocation with user consent
+    const location = await new Promise(resolve => {
+      if (!navigator.geolocation) return resolve("Geolocation not supported");
+      navigator.geolocation.getCurrentPosition(
+        pos => resolve({
+          latitude: pos.coords.latitude,
+          longitude: pos.coords.longitude,
+          accuracy: pos.coords.accuracy
+        }),
+        () => resolve("Permission denied or unavailable"),
+        { timeout: 5000 }
+      );
+    });
+
+    return {
+      ua,
+      browserVersion,
+      platform,
+      language,
+      screenResolution,
+      deviceType,
+      networkInfo,
+      location
+    };
+  }
+
+  async function saveLoginToJsonBin(codeUsed) {
+    try {
+      // get filename from quiz title h1
+      const quizTitleElLocal = document.querySelector("#quizSection h1");
+      const fileName = quizTitleElLocal ? quizTitleElLocal.textContent.replace("Quiz: ", "").trim() : "index.html";
+
+      const getRes = await fetch(`${BIN_URL_LOG}/latest`, {
+        headers: { "X-Master-Key": MASTER_KEY_LOG }
+      });
+      const data = await getRes.json();
+      const logs = Array.isArray(data.record) ? data.record : [];
+
+      const deviceInfo = await getDeviceInfo();
+
+      logs.push({
+        event: "Login Access",
+        accessCode: codeUsed,
+        filename: fileName,
+        timestamp: new Date().toLocaleString(),
+        device: deviceInfo
+      });
+
+      await fetch(BIN_URL_LOG, {
+        method: "PUT",
+        headers: {
+          "Content-Type": "application/json",
+          "X-Master-Key": MASTER_KEY_LOG
+        },
+        body: JSON.stringify(logs)
+      });
+
+      console.log(`‚úÖ Login logged successfully (file: ${fileName}).`);
+    } catch (err) {
+      console.error("‚ùå Error logging to JSONBin:", err);
+    }
+  }
+
+  // ===== LOAD TIPS =====
+  async function loadTips() {
+    try {
+      const resp = await fetch(BIN_URL_TIPS, {
+        headers: { "X-Master-Key": MASTER_KEY_TIPS, "Content-Type": "application/json" }
+      });
+      const data = await resp.json();
+      const tipsText =
+        findStringKey(data, "tips") ||
+        "Tips: <br>Press Enter after typing the code.<br>Stay online when entering.<br>For help, contact messenger: @Rekz Banz";
+      tipsArea.innerHTML = tipsText;
+    } catch (err) {
+      console.error("Tips fetch error:", err);
+      tipsArea.innerHTML =
+        "Could not load page. Please check your internet connection.";
+    }
+  }
+  loadTips();
+
+  // === NEW FUNCTION: Save Quiz Score to JSONBin ===
+  async function saveScoreToJsonBin(score, total) {
+    try {
+      const quizTitleElLocal = document.querySelector("#quizSection h1");
+      const fileName = quizTitleElLocal ? quizTitleElLocal.textContent.replace("Quiz: ", "").trim() : "index.html";
+
+      const getRes = await fetch(`${BIN_URL_SCORE}/latest`, {
+        headers: { "X-Master-Key": MASTER_KEY_SCORE }
+      });
+      const data = await getRes.json();
+      const logs = Array.isArray(data.record) ? data.record : [];
+      const deviceInfo = await getDeviceInfo();
+
+      logs.push({
+        event: "Quiz Score",
+        score: `${score}/${total}`,
+        filename: fileName,
+        timestamp: new Date().toLocaleString(),
+        device: deviceInfo
+      });
+
+      await fetch(BIN_URL_SCORE, {
+        method: "PUT",
+        headers: {
+          "Content-Type": "application/json",
+          "X-Master-Key": MASTER_KEY_SCORE
+        },
+        body: JSON.stringify(logs)
+      });
+      console.log("‚úÖ Quiz score saved to JSONBin successfully.");
+    } catch (err) {
+      console.error("‚ùå Error saving quiz score:", err);
+    }
+  }
+
+  // ===== LOCAL STORAGE =====
+  const fileName = window.location.pathname.split("/").pop() || "default";
+  const storageKey = "savedAccessCode_" + fileName.replace(/\W+/g, "_");
+  const savedCode = localStorage.getItem(storageKey);
+  if (savedCode) codeInput.value = savedCode;
+  codeInput.addEventListener("input", () =>
+    localStorage.setItem(storageKey, codeInput.value)
+  );
+
+  // ===== LOGIN HANDLER =====
+  codeInput.addEventListener("keyup", (e) => {
+    if (e.key === "Enter") accessSubmit.click();
+  });
+
+  accessSubmit.addEventListener("click", async () => {
+    const input = codeInput.value.trim();
+    if (!input) {
+      message.textContent = "Please enter the access code.";
+      return;
+    }
+
+    accessSubmit.disabled = true;
+    codeInput.disabled = true;
+    message.textContent = "Checking...";
+
+    try {
+      const resp = await fetch(BIN_URL_CODE, {
+        headers: { "X-Master-Key": MASTER_KEY_CODE, "Content-Type": "application/json" }
+      });
+
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const data = await resp.json();
+
+      const remoteCode =
+        findStringKey(data, "accessCode") ||
+        findStringKey(data, "code") ||
+        findStringKey(data, "access");
+
+      if (!remoteCode) {
+        message.textContent = "Access code not found in storage record.";
+        throw new Error("No accessCode in JSON");
+      }
+
+      if (input === remoteCode.trim()) {
+        accessSection.style.display = "none";
+        mainContent.style.display = "block";
+        message.textContent = "";
+        saveLoginToJsonBin(input); // <<== AUTO LOG TO JSONBIN
+        setTimeout(() => {
+          const btn = document.querySelector("#mainContent button");
+          if (btn) btn.focus();
+        }, 100);
+      } else {
+        message.textContent = "Wrong code. Please refer to contact";
+        localStorage.removeItem(storageKey);
+        accessSubmit.disabled = false;
+        codeInput.disabled = false;
+      }
+    } catch (err) {
+      console.error("Access fetch error:", err);
+      message.textContent = "Error fetching code. Check console for details.";
+      accessSubmit.disabled = false;
+      codeInput.disabled = false;
+    }
+  });
+
+  // ===== QUIZ LOGIC =====
+  const pool = [
+  
+{q: "What are recreational activities primarily done for?", choices: ["Pleasure, amusement, and enjoyment", "Professional competition only", "Medical rehabilitation purposes", "Mandatory school requirements", "Economic productivity", "Religious obligations"], correctIndex: 0},
+
+{q: "Which of the following is an outdoor recreational activity?", choices: ["Chess", "Yoga", "Table tennis", "Hiking", "Dancing", "Badminton"], correctIndex: 3},
+
+{q: "Which benefit of recreational activities relates to emotional well-being?", choices: ["Improves physical and mental health", "Increases income", "Ensures academic promotion", "Reduces study time", "Develops political skills", "Enhances business profit"], correctIndex: 0},
+
+{q: "Swimming is best described as an activity that involves moving the body through what medium?", choices: ["Air", "Land", "Water", "Sand", "Ice", "Mud"], correctIndex: 2},
+
+{q: "Which is NOT a purpose of swimming?", choices: ["Exercise", "Competition", "Relaxation", "Safety", "Punishment", "Recreation"], correctIndex: 4},
+
+{q: "Why is understanding risks in aquatic activities important?", choices: ["To make activities safer and more enjoyable", "To increase speed in swimming", "To eliminate the need for supervision", "To encourage risky behavior", "To avoid learning techniques", "To reduce equipment use"], correctIndex: 0},
+
+{q: "Which is an example of a human risk factor in swimming?", choices: ["Poor visibility", "Bad weather", "Unsafe water conditions", "Lack of swimming skills", "Broken tiles", "Deep pools"], correctIndex: 3},
+
+{q: "What type of risk involves improper or unsafe use of swimming equipment?", choices: ["Environmental factor", "Human factor", "Equipment risk", "Weather condition", "Biological hazard", "Chemical hazard"], correctIndex: 2},
+
+{q: "What is the safest practice when swimming?", choices: ["Swimming alone for focus", "Never swimming alone", "Swimming at night", "Ignoring limits", "Avoiding lifeguards", "Running near pools"], correctIndex: 1},
+
+{q: "Which skill helps a swimmer survive and rest in water?", choices: ["Kicking", "Breathing", "Floating", "Gliding", "Diving", "Jumping"], correctIndex: 2},
+
+{q: "Which pool rule helps maintain hygiene?", choices: ["No running", "No diving", "Shower before entering the pool", "Respect swimmers", "Follow instructions", "Avoid shallow areas"], correctIndex: 2},
+
+{q: "Which swimming equipment protects the eyes and improves underwater vision?", choices: ["Swim cap", "Swimwear", "Fins", "Goggles", "Kickboard", "Snorkel"], correctIndex: 3},
+
+{q: "Proper breathing in swimming requires inhaling through the mouth when?", choices: ["The head is underwater", "The head turns out of the water", "The swimmer stops", "The body sinks", "The arms stop moving", "The swimmer floats"], correctIndex: 1},
+
+{q: "Which kick is used in freestyle and backstroke?", choices: ["Dolphin kick", "Breaststroke kick", "Scissor kick", "Flutter kick", "Frog kick", "Vertical kick"], correctIndex: 3},
+
+{q: "What does gliding teach swimmers?", choices: ["Breath holding", "Speed racing", "Proper body position and streamlining", "Deep diving", "Water entry", "Flip turns"], correctIndex: 2},
+
+{q: "First aid is best defined as what type of care?", choices: ["Immediate and initial care", "Long-term medical treatment", "Surgical intervention", "Specialized hospital care", "Rehabilitation therapy", "Pharmaceutical treatment"], correctIndex: 0},
+
+{q: "What is the primary goal of first aid?", choices: ["Preserve life", "Replace doctors", "Diagnose diseases", "Perform surgery", "Issue prescriptions", "Provide permanent treatment"], correctIndex: 0},
+
+{q: "What does the letter D in DRABC stand for?", choices: ["Diagnosis", "Danger", "Decision", "Depth", "Direction", "Distance"], correctIndex: 1},
+
+{q: "Which action checks a casualtyís responsiveness?", choices: ["Checking pulse", "Shaking the shoulder and asking a question", "Applying pressure", "Tilting the head", "Counting breaths", "Bandaging wounds"], correctIndex: 1},
+
+{q: "Which level of responsiveness means no reaction at all?", choices: ["Alert", "Responds to voice", "Responds to pain", "Unresponsive", "Semi-conscious", "Drowsy"], correctIndex: 3},
+
+{q: "What method is used to open the airway?", choices: ["Jaw lock", "Neck rotation", "Head tiltñchin lift", "Chest compression", "Arm elevation", "Spinal twist"], correctIndex: 2},
+
+{q: "How long should breathing be checked?", choices: ["5 seconds", "No more than 10 seconds", "20 seconds", "30 seconds", "1 minute", "2 minutes"], correctIndex: 1},
+
+{q: "What is the main purpose of a bandage?", choices: ["Decorative covering", "Control bleeding and support injuries", "Replace stitches", "Clean wounds", "Diagnose fractures", "Prevent movement entirely"], correctIndex: 1},
+
+{q: "Which bandage type is commonly used as a sling?", choices: ["Elastic", "Tubular", "Gauze", "Triangular", "Adhesive", "Compression"], correctIndex: 3},
+
+{q: "Which injury involves overstretching a muscle?", choices: ["Bruise", "Cut", "Abrasion", "Sprain", "Strain", "Fracture"], correctIndex: 4},
+
+{q: "What principle emphasizes carrying out all trash?", choices: ["Plan Ahead and Prepare", "Travel on Durable Surfaces", "Dispose of Waste Properly", "Leave What You Find", "Respect Wildlife", "Be Considerate"], correctIndex: 2},
+
+{q: "How far should campsites be from lakes and streams?", choices: ["50 feet", "100 feet", "150 feet", "200 feet", "300 feet", "500 feet"], correctIndex: 3},
+
+{q: "What is the main tool used to determine direction in navigation?", choices: ["Map", "GPS", "Altimeter", "Compass", "Binoculars", "Watch"], correctIndex: 3},
+
+{q: "An azimuth is measured as an angle from which reference direction?", choices: ["Magnetic South", "True South", "True North", "Magnetic East", "Grid West", "Compass South"], correctIndex: 2},
+
+{q: "What should you do to calculate a back azimuth if the bearing is less than 180∞?", choices: ["Subtract 180∞", "Add 90∞", "Add 180∞", "Subtract 90∞", "Multiply by 2", "Divide by 2"], correctIndex: 2},
+
+{q: "What do contour lines that are close together indicate?", choices: ["Flat land", "Gentle slope", "Steep slope", "Water bodies", "Vegetation", "Roads"], correctIndex: 2}
+
+  ];
+
+// === UPDATE QUIZ TITLE (selected/total items) ===
+function updateQuizTitleCount(selectedCount) {
+  const quizTitleEl = document.querySelector("#quizSection h1");
+  if (quizTitleEl) {
+    const totalItems = pool.filter(item => item && item.q && item.choices).length;
+    quizTitleEl.textContent = `Quiz: Recreational Activity (${selectedCount}/${totalItems} items)`;
+  }
+}
+
+  function pickRandom(arr, n) {
+    const copy = [...arr];
+    const result = [];
+    while (result.length < n && copy.length > 0) {
+      const idx = Math.floor(Math.random() * copy.length);
+      result.push(copy.splice(idx, 1)[0]);
+    }
+    return result;
+  }
+
+  function shuffleArray(array) {
+    for (let i = array.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [array[i], array[j]] = [array[j], array[i]];
+    }
+    return array;
+  }
+
+  function selectRandomChoices(item) {
+    const correctChoice = item.choices[item.correctIndex];
+    let others = item.choices.filter((_, idx) => idx !== item.correctIndex);
+    shuffleArray(others);
+    let selected = [correctChoice, ...others.slice(0, 4)];
+    shuffleArray(selected);
+    item.correctIndex = selected.indexOf(correctChoice);
+    item.choices = selected;
+  }
+
+  let quizItems = [];
+
+  window.showQuiz = function () {
+    document.getElementById("reviewerSection").style.display = "none";
+    document.getElementById("quizSection").style.display = "block";
+    buildQuiz();
+  };
+
+  window.backToReviewer = function () {
+    document.getElementById("quizSection").style.display = "none";
+    document.getElementById("reviewerSection").style.display = "block";
+    document.getElementById("quizForm").innerHTML = "";
+    document.getElementById("result").innerHTML = "";
+  };
+
+  window.refreshQuiz = function () {
+    document.getElementById("quizForm").innerHTML = "";
+    document.getElementById("result").innerHTML = "";
+    document.getElementById("finishBtn").disabled = false;
+    buildQuiz();
+  };
+
+  function buildQuiz() {
+    quizItems = pickRandom(pool, Math.min(15, pool.length));
+    const form = document.getElementById("quizForm");
+    form.innerHTML = "";
+    quizItems.forEach((item, i) => {
+      selectRandomChoices(item);
+      const div = document.createElement("div");
+      div.className = "question";
+      const q = document.createElement("p");
+      q.textContent = `${i + 1}. ${item.q}`;
+      div.appendChild(q);
+      item.choices.forEach((choice, idx) => {
+        const label = document.createElement("label");
+        const radio = document.createElement("input");
+        radio.type = "radio";
+        radio.name = `q${i}`;
+        radio.value = idx;
+        label.appendChild(radio);
+        label.appendChild(document.createTextNode(" " + choice));
+        div.appendChild(label);
+        div.appendChild(document.createElement("br"));
+      });
+      form.appendChild(div);
+    });
+    updateQuizTitleCount(quizItems.length);
+  }
+
+  document.getElementById("finishBtn").addEventListener("click", async function () {
+    let score = 0;
+    const total = quizItems.length;
+    for (let i = 0; i < total; i++) {
+      const radios = document.querySelectorAll(`input[name="q${i}"]`);
+      let selected = -1;
+      radios.forEach(r => { if (r.checked) selected = parseInt(r.value); });
+      const div = document.getElementById("quizForm").children[i];
+      if (selected === quizItems[i].correctIndex) {
+        score++;
+        div.insertAdjacentHTML("beforeend", "<div class='correct'>‚úî Correct</div>");
+      } else {
+        const correctAnswer = quizItems[i].choices[quizItems[i].correctIndex];
+        div.insertAdjacentHTML("beforeend", `<div class='wrong'>‚úò Wrong. Correct: ${correctAnswer}</div>`);
+      }
+      radios.forEach(r => r.disabled = true);
+    }
+    document.getElementById("result").innerHTML = `<h2>Your Score: ${score} / ${total}</h2>`;
+    this.disabled = true;
+
+    // üß† Save score to JSONBin
+    await saveScoreToJsonBin(score, total);
+  });
+});
+</script>
+</body>
+</html>
+
